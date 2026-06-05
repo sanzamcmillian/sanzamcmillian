@@ -6,8 +6,7 @@
 
 📍 Pretoria, South Africa &nbsp;|&nbsp; 📬 [sanzamcmillian@gmail.com](mailto:sanzamcmillian@gmail.com) &nbsp;|&nbsp; 🏆 KFC Hunger Hack 2025 — 2nd Place
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/sanele-skhosana-29b0b0279)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanzamcmillian@gmail.com)
 
 </div>
